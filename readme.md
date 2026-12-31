@@ -10,7 +10,7 @@ I’m keeping the source code private in accordance with my Georgia Tech course 
 
 ## Screenshots
 
-https://github.com/user-attachments/assets/0e43bc3c-a46b-4dec-a0a2-5ce7cd77f2d8
+https://github.com/user-attachments/assets/6e504f0d-47f1-4dd2-9b75-6f8fbe5fa009
 
 Save the images in `screenshots/` and uncomment the matching Markdown lines to display them on GitHub.
 
